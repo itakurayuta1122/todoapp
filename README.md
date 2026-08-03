@@ -1,5 +1,8 @@
 # React + TypeScript + Vite
 
+## 公開URL
+https://itakurayuta1122.github.io/todoapp/
+
 ## プロジェクトの目的
 このプロジェクトは、Todoアプリケーションの開発を通じて、ReactとTypeScriptの基本的な概念（コンポーネント構成、状態管理、propsの受け渡しなど）を学習・実践するために作成された練習用アプリケーションです。
 
